@@ -150,10 +150,10 @@ aws_s3_object.index_html
 
 <!-- 実装まで進んだら書きます。 -->
 
-- 変更したところと理由：
-- plan の差分（最後の行と、変わるリソース）：
-- 変更の前後の結果（同じ質問での違い）：
-- 戻し方と、戻した結果：
+- 変更したところと理由：モデルをus.amazon.nova-micro-v1:0に変更
+- plan の差分（最後の行と、変わるリソース）：Plan: 0 to add, 1 to change, 0 to destroy
+- 変更の前後の結果（同じ質問での違い）：試した質問ではあまり変わらなかった。
+- 戻し方と、戻した結果：simplechat/terraform/terraform.tfvarsを編集しplan、applyを実行。あまり変化なし。
 
 ### 発展1 の記録
 
